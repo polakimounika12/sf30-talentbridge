@@ -1,0 +1,35 @@
+# Day 2/30 – Job Openings | TalentBridge
+
+**Challenge:** PermiesIntelli Salesforce 30-Day Challenge
+
+## Objective
+Create a Custom Object to manage job openings received from clients.
+
+## Work Completed
+1. Created a Custom Object – Job Opening (`Job_Opening__c`).
+2. Created Client Lookup field connected to Account.
+3. Created Status Picklist (Open, On Hold, Closed).
+4. Created Min Experience Number field.
+5. Created three Job Opening records:
+   - Salesforce Developer – Nimbus Software – Open – 2 Years
+   - QA Engineer – Orbit Fintech – Open – 1 Year
+   - Java Lead – Nimbus Software – Closed – 6 Years
+6. Created Open Jobs List View with Status = Open filter.
+7. Verified Job Openings under Nimbus Software Account.
+
+## Key Learnings
+- Learned Custom Object creation.
+- Understood Lookup Relationship.
+- Practiced creating Picklist and Number fields.
+- Learned to create custom List Views.
+
+**Field Label vs API Name:** Field Label is the user-friendly name displayed in Salesforce, while API Name is used in development and automation.
+
+## Screenshots
+Add Day 2 implementation screenshots here.
+
+
+## Next Steps
+Continue with Day 3 of the TalentBridge project.
+
+**#PermiesIntelliSF30 | PermiesIntelli**
