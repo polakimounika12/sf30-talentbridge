@@ -100,7 +100,9 @@ private class ApplicationTriggerTest {
 
 ### 📸 Screenshot 1 – Test class, shared data and initial coverage
 
-<!-- Paste screenshot 1 here -->
+<img width="1906" height="919" alt="image" src="https://github.com/user-attachments/assets/5c92596a-b3ca-4097-b177-e226d438a956" />
+
+
 
 ## 13.2 – What each test should prove
 
@@ -118,7 +120,8 @@ In Salesforce Developer Console, choose **Test → New Run**, select the test cl
 
 ### 📸 Screenshot 2 – All three methods selected in Developer Console
 
-<!-- Paste screenshot 2 here -->
+<img width="921" height="621" alt="image" src="https://github.com/user-attachments/assets/1f4394cd-b074-4b13-aec8-c866617da935" />
+
 
 ### Debugging the hiring test
 
@@ -126,36 +129,19 @@ The first four runs each showed one failure. Trigger coverage was 75% and handle
 
 ### 📸 Screenshot 3 – Earlier runs with one failure out of three
 
-<!-- Paste screenshot 3 here -->
+<img width="1906" height="254" alt="image" src="https://github.com/user-attachments/assets/da881455-7683-43fd-9890-438e9180a62d" />
+
 
 The earlier test set the stage to `Offered`. An offer should leave the job open, so that setup didn't match the assertion expecting `Closed`.
 
 ### 📸 Screenshot 4 – Original hiring test using Offered
 
-<!-- Paste screenshot 4 here -->
-
-### The correction
-
-```apex
-update new Application__c(Id = app.Id, Stage__c = 'Hired');
-```
+<img width="754" height="676" alt="image" src="https://github.com/user-attachments/assets/f8555d6a-db61-4cdc-9bab-ab6ca93cdd1a" />
 
 The existing ID tells Salesforce which application to update. The fresh Apex object sends only the ID and stage. I kept the job ID on the original `app` variable so I could query the job after the trigger ran and check its saved status.
 
 ## 13.4 – Final results
-
-The 8:11:40 PM run showed **3 tests, 0 failures**. The earlier runs each showed one failure.
-
-| Component | Earlier coverage | Latest coverage | Lines covered |
-| --- | ---: | ---: | ---: |
-| `ApplicationTrigger` | 75% | 100% | 4/4 |
-| `ApplicationTriggerHandler` | 54% | 95% | 23/24 |
-
-The console also showed 36% overall coverage across the org, including other Apex classes and triggers.
-
-### 📸 Screenshot 5 – Three passing tests and final code coverage
-
-<!-- Paste screenshot 5 here -->
+<img width="1887" height="297" alt="image" src="https://github.com/user-attachments/assets/9d9de771-529c-4edb-a458-8bd0f9efa1cf" />
 
 ## Bonus challenge – Can the test catch a broken rule?
 
